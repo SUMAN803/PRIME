@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <script>
+            function PRIME()
+            {
+                let i,c=0,a;
+                a=document.getElementById("i1").value;
+                for(i=1;i<=a;i++)
+                {
+                    if(a%i==0)
+                    {
+                        c++;
+                    }
+                    
+                }
+                if(c==2)
+                {
+                    document.getElementById("res").textContent=(a+" IS A PRIME NUMBER");
+                }
+                else
+                 document.getElementById("res").textContent=(a+" IS NOT A PRIME NUMBER");
+            }
+        </script>
+    </head>
+    <body>
+        <center>
+        <h1>PRIME CALCULATER</h1>
+        <p>
+            Enter a number
+        </p>
+        <input id="i1" type="number">
+        <br><br>
+        <button onclick="PRIME()" > Go</button>
+        <br>
+        <p id="res"></p>
+        </center>
+    </body>
+</html>
